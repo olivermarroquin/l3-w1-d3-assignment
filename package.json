@@ -1,0 +1,24 @@
+{
+  "name": "l3-w1-d3-assignment",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/olivermarroquin/l3-w1-d3-assignment.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/olivermarroquin/l3-w1-d3-assignment/issues"
+  },
+  "homepage": "https://github.com/olivermarroquin/l3-w1-d3-assignment#readme",
+  "dependencies": {
+    "chalk": "^5.6.2"
+  }
+}
